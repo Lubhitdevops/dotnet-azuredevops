@@ -1,0 +1,64 @@
+@page
+@model SimpleWebApp.Pages.IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Simple Web App</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            text-align: center;
+            padding: 80px;
+        }
+
+        h1 {
+            color: #0078d7;
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.4em;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            width: 450px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #0078d7;
+            color: #fff;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 1.1em;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #005a9e;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Hello, Azure DevOps!</h1>
+        <p>This is your beautiful .NET 6 web app ready for CI/CD pipeline.</p>
+        <a class="btn">Let's Go 🚀</a>
+    </div>
+</body>
+</html>
